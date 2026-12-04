@@ -18,8 +18,6 @@
 <p align="center">
   <a href="https://www.ravflow.com"><strong>Website</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/ravflow/download"><strong>Downloads</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:hello@ravflow.com"><strong>hello@ravflow.com</strong></a>
 </p>
 
@@ -33,14 +31,6 @@
 | **Global Business & Team Software** | Cross-border business software, multilingual platforms, and desktop/web tools built for teams. |
 | **Bespoke Brand & Product Websites** | High-craft brand websites and product showcases engineered for clarity and growth. |
 | **Global Payments & Subscriptions** | End-to-end international billing, memberships, and subscription infrastructure. |
-
-### Public Repositories
-
-| Repository | Description |
-| :--- | :--- |
-| [`ravflow/download`](https://github.com/ravflow/download) | Official RavFlow desktop installers. |
-| [`ravflow/ravflow-relay-releases`](https://github.com/ravflow/ravflow-relay-releases) | RavFlow Relay installers (release distributions). |
-| [`ravflow/n8n-nodes-fanqie`](https://github.com/ravflow/n8n-nodes-fanqie) | Experimental n8n community node for the Fanqie Novel author workspace (TypeScript / MIT). |
 
 ---
 
